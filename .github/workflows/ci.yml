@@ -39,6 +39,4 @@ jobs:
           python -m pip install --upgrade "setuptools>=84.1.0" pip-audit
           pip-audit --skip-editable
       - name: Lint
-        run: |
-          python -m ruff check --diff . || true
-          python -m ruff check .
+        run: python -m ruff check .
