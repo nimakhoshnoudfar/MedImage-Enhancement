@@ -19,11 +19,15 @@ jobs:
         python-version: ["3.15", "3.14", "3.13", "3.12", "3.11"]
     steps:
       - name: Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+          ref: ${{ github.event.pull_request.head.ref || github.ref }}
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python-version }}
+          check-latest: true
       - name: Install package and test tools
         run: |
           python -m pip install --upgrade pip
