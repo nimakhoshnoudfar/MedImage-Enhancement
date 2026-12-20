@@ -17,6 +17,14 @@ The project aims to support denoising, contrast enhancement, artifact assessment
 
 A zero-mandatory-cost architecture does not guarantee unlimited free GPU capacity. Third-party free tiers may be limited, unavailable, or changed. CPU execution remains the required fallback.
 
+## Python compatibility
+
+- **Primary development and CI target:** latest stable Python 3.15 release.
+- **Compatibility range:** Python 3.11 and newer, subject to the versions tested in CI.
+- The CI matrix tests Python 3.15, 3.14, 3.13, 3.12, and 3.11.
+
+The Python 3.15 series is the latest stable series at the time of this update. Use the latest available 3.15 patch release rather than pinning an older patch version.
+
 ## Current implementation
 
 - provider-neutral algorithm and execution contracts;
@@ -29,19 +37,19 @@ The IdentityAlgorithm is a pipeline test fixture. It passes input through unchan
 
 ## Quick start
 
-Requires Python 3.11 or newer.
+Requires Python 3.11 or newer. For the primary development target, use the latest stable Python 3.15 release.
 
 Create and activate a virtual environment.
 
 **Windows PowerShell**
 ```powershell
-py -3.11 -m venv .venv
+py -3.15 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
 **Linux / macOS**
 ```bash
-python3 -m venv .venv
+python3.15 -m venv .venv
 source .venv/bin/activate
 ```
 
