@@ -36,7 +36,7 @@ jobs:
         run: python -m pytest
       - name: Dependency security audit
         run: |
-          python -m pip install --upgrade pip-audit
+          python -m pip install --upgrade "setuptools>=84.1.0" pip-audit
           pip-audit --skip-editable
       - name: Lint
         run: |
