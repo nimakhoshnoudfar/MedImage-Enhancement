@@ -37,12 +37,17 @@ MDCG guidance is non-binding; legislation and competent-authority interpretation
 Assess HIPAA applicability by role and context; it does not automatically apply to every software developer. Verify current QMSR and FDA requirements at submission time.
 
 ## 4. United Kingdom
-- MHRA: https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency
+- MHRA software and AI as a medical device guidance (updated 3 February 2025): https://www.gov.uk/government/publications/software-and-artificial-intelligence-ai-as-a-medical-device/software-and-artificial-intelligence-ai-as-a-medical-device
+- MHRA standalone software guidance v1.10g: https://assets.publishing.service.gov.uk/media/6abf6c8c943e890cb55e5e52/Medical_device_stand-alone_software_including_apps__including_IVDMDs.pdf
 - UK Medical Devices Regulations 2002: https://www.legislation.gov.uk/uksi/2002/618/contents
-Confirm current MHRA software/AI guidance, Great Britain and Northern Ireland routes, registration, UK Responsible Person, CE recognition, and UKCA requirements separately.
+- MHRA SaMD vigilance guidance (updated 15 January 2025): https://www.gov.uk/government/publications/reporting-adverse-incidents-involving-software-as-a-medical-device-under-the-vigilance-system/guidance-for-manufacturers-on-reporting-adverse-incidents-involving-software-as-a-medical-device-under-the-vigilance-system
+Confirm Great Britain and Northern Ireland routes, registration, UK Responsible Person, CE recognition, UKCA requirements, and post-market duties separately.
+
+- MHRA Good Machine Learning Practice guiding principles (updated 5 October 2026): https://www.gov.uk/government/publications/good-machine-learning-practice-for-medical-device-development-guiding-principles/good-machine-learning-practice-for-medical-device-development-guiding-principles
 
 ## 5. International regulator guidance
 - IMDRF publications: https://www.imdrf.org/documents
+- EU MDCG 2019-16 Rev.1, cybersecurity for medical devices: https://health.ec.europa.eu/document/download/b23b362f-8a56-434c-922a-5b3ca4d0a7a1_en?filename=md_cybersecurity_en.pdf
 - IMDRF SaMD Clinical Evaluation N41:2017: https://www.imdrf.org/sites/default/files/docs/imdrf/final/technical/imdrf-tech-170921-samd-n41-clinical-evaluation_1.pdf
 
 ## 6. DICOM
