@@ -1,0 +1,2 @@
+requirement_id,requirement_text,source_or_rationale,criticality,design_output,related_hazard,risk_control,verification_id,verification_result,release_version,status,reviewer,review_date
+SYS-001,"Example: preserve original input file unchanged","Image integrity principle","TBD","TBD","IMG-01","Input immutability","VER-001","Not run","TBD","Draft","",""
