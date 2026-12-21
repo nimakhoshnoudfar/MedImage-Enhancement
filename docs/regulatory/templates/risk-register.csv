@@ -1,0 +1,2 @@
+risk_id,hazard,hazardous_situation,sequence_of_events,harm,severity_scale,severity,probability_scale,probability,initial_risk,acceptability_criteria,risk_control,control_verification,residual_risk,overall_residual_risk_decision,owner,status,review_date
+IMG-001,"TBD","TBD","TBD","TBD","Not defined","","Not defined","","Not assessed","Not approved","TBD","TBD","Not verified","Not assessed","Pending","TBD","Open",""
