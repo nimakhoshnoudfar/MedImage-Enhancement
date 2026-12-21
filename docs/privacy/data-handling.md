@@ -10,7 +10,7 @@ All medical images and associated metadata are treated as sensitive by default. 
 
 - Identifiable or potentially identifiable data must remain in a user-controlled local or institution-approved environment.
 - Public cloud notebooks and public hosted APIs must not receive identifiable patient data.
-- The initial cloud workflow is restricted to public, synthetic, or appropriately de-identified data whose terms permit the intended use.
+- Remote execution is restricted to data explicitly classified as public or synthetic. Identifiable, de-identified, and unknown data are blocked from remote execution under the current policy, even when common identifiers appear to have been removed.
 - De-identification must not be represented as guaranteed merely because common DICOM tags were removed.
 - Users must be warned that burned-in text and indirect identifiers may remain in image pixels or metadata.
 
