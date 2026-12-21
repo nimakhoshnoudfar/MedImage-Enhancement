@@ -3,9 +3,12 @@
 Version: 0.1.0 | Status: Initial framework; not an ISO 13485-certified QMS | Review date: 2026-12-21
 
 ## 1. Scope
-Minimum quality-management processes for transition from an open-source research toolkit toward a potential medical-device software product. This document does not assert ISO 13485 conformity or certification. Scope and certification needs depend on the legal manufacturer and product pathway.
+Minimum quality-management processes for transition from an open-source research toolkit toward a potential medical-device software product. The currently stated project owner is Nima Khoshnoudfar acting as an individual/natural person; no company is declared. See MAN-001.
+
+This document does not assert ISO 13485 conformity or certification. If the individual becomes the legal manufacturer, QMS responsibilities attach to the applicable manufacturer and must be implemented at a scale appropriate to the product and legal requirements. A one-person operation does not remove applicable obligations. Certification is a separate question from whether a QMS must be implemented.
 
 ## 2. Quality principles
+For a one-person project, roles may be combined only where appropriate, but competence, review independence limitations, approvals, and objective evidence must be documented. Use external competent reviewers for decisions that require independence or clinical/regulatory expertise.
 Safety and image integrity take precedence over visual attractiveness. Requirements, risks, design decisions, tests, and releases must be traceable. Changes must be reviewed and verified. Evidence must be reproducible and retained. Nonconformities and vulnerabilities must be triaged. Suppliers, libraries, datasets, and model weights must be evaluated. Clinical claims require evidence and approval.
 
 ## 3. Required processes and records
@@ -36,5 +39,8 @@ Retention periods must be determined after applicable legal and contractual requ
 ## 7. Open-source governance
 Track source-code, dependency, dataset, and model licenses separately. Preserve required notices. Public download does not imply redistribution rights. Do not commit patient data, credentials, private keys, or restricted weights. Record provenance and checksums where redistribution is permitted.
 
-## 8. Certification boundary
-ISO 13485 certification is an external assessment of an organization's QMS scope. Repository documents alone do not constitute certification.
+## 8. Individual-owner operating model
+Maintain a responsibility matrix even if one individual performs most activities. At minimum distinguish project owner, software developer, risk owner, quality/document controller, security reviewer, and clinical/regulatory reviewer. Where one person holds multiple roles, record the limitation and use independent external review where warranted. Do not invent signatures or approvals.
+
+## 9. Certification boundary
+ISO 13485 certification is an external assessment of a defined QMS scope. A natural person may be the manufacturer under applicable law, but repository documents alone do not constitute certification. Do not claim certification unless a valid certificate has been issued for the actual manufacturer and scope.
