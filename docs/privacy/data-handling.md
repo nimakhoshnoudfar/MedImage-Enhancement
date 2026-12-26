@@ -10,8 +10,9 @@ All medical images and associated metadata are treated as sensitive by default. 
 
 - Identifiable or potentially identifiable data must remain in a user-controlled local or institution-approved environment.
 - Public cloud notebooks and public hosted APIs must not receive identifiable patient data.
-- The initial cloud workflow is restricted to public, synthetic, or appropriately de-identified data whose terms permit the intended use.
-- De-identification must not be represented as guaranteed merely because common DICOM tags were removed.
+- Remote execution is permitted only for data explicitly classified as PUBLIC or SYNTHETIC, and only when the applicable dataset and provider terms permit the intended use.
+- IDENTIFIABLE, DE-IDENTIFIED, and UNKNOWN data classifications are blocked from all remote execution under the current project policy.
+- De-identification must not be represented as guaranteed merely because common DICOM tags were removed; DE-IDENTIFIED remains blocked from remote execution under the current policy.
 - Users must be warned that burned-in text and indirect identifiers may remain in image pixels or metadata.
 
 ## 3. Data minimization
@@ -49,7 +50,7 @@ Before a cloud job is created, the application must:
 5. show exactly which files will be exported;
 6. require explicit confirmation.
 
-If classification is unknown or validation fails, cloud export is blocked.
+If classification is unknown or validation fails, cloud export is blocked. The application must also reject IDENTIFIABLE and DE-IDENTIFIED classifications, regardless of claimed tag removal or other de-identification steps.
 
 ## 7. Regulatory and security boundary
 
